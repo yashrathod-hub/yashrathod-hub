@@ -10,6 +10,8 @@ I'm studying for an MSc in Cyber Security at De Montfort University in Leicester
 
 ## Projects
 
+[forensic-case-timeline](https://github.com/yashrathod-hub/forensic-case-timeline) is my main project. It reads server logs, browser history, phone databases and photos, puts them on one timeline in an SQL database and flags activity worth checking.
+
 [cybersecurity-small-projects](https://github.com/yashrathod-hub/cybersecurity-small-projects) has seven small Python tools. Three to start with:
 
 - [phone-timeline](https://github.com/yashrathod-hub/cybersecurity-small-projects/tree/main/phone-timeline) puts messages and calls from a phone extraction on one timeline
